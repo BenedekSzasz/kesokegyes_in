@@ -34,4 +34,15 @@ public class Solution {
     public static void task04() {
         throw new UnsupportedOperationException();
     }
+
+    public static void task05() {
+        Employee dani = new Employee();
+        dani.name = "Prima Dániel";
+        System.out.println(dani.name);
+
+        Engineer kari = new Engineer();
+        kari.diploma = "12345ABC";
+        kari.name = "Csupasz Károly";
+        System.err.println(kari.name);
+    }
 }
