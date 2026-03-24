@@ -10,7 +10,8 @@ public class Cal {
             String numStr = sc.nextLine();
             num = Integer.parseInt(numStr);
             if (num <= 0) {
-                throw new RosszSzamException();
+                String msg = "A szám nem lehet 0 vagy kissebb.";
+                throw new WrongNumberException(msg);
             }
         }
     }

@@ -9,7 +9,29 @@ public class Solution {
             System.err.println("Hiba! A szám formátuma nem megfelelő!");
             System.err.println(e.getMessage());
             e.printStackTrace();
-            
         }       
+    }
+    public static void task02() {
+        Cal cal = new Cal();
+        try {
+            cal.input();
+        } catch (WrongNumberException e) {
+            System.err.println(e.getMessage());
+        }
+    }
+    public static void task03() {
+                Cal cal = new Cal();
+        try {
+            cal.input();
+            System.out.println("OK");
+        } catch (WrongNumberException e) {
+            System.err.println(e.getMessage());
+        }finally{
+            System.out.println("Vége");
+        }
+    }
+
+    public static void task04() {
+        throw new UnsupportedOperationException();
     }
 }
